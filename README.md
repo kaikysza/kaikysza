@@ -16,19 +16,19 @@
 
 ```js
 const kaiky = {
-  cargo:       "Desenvolvedor Front-end",
-  foco:        ["Interfaces bonitas", "Experiência do usuário", "Código limpo"],
-  stack:       ["HTML", "CSS", "JavaScript", "PHP", "Dart"],
-  aprendendo:  "Flutter e animações para a web ✨",
-  curiosidade: "Se uma div não está centralizada, eu não durmo 😅",
+  cargo:      "Desenvolvedor Front-end",
+  foco:       ["Interfaces", "Experiência do usuário (UX/UI)", "Qualidade de código"],
+  stack:      ["HTML", "CSS", "JavaScript", "PHP", "Dart"],
+  aprendendo: "Flutter e desenvolvimento de aplicações mobile",
+  objetivo:   "Criar soluções digitais funcionais, intuitivas e eficientes",
 };
 ```
 
-- 🎨 Apaixonado por transformar design em **interfaces responsivas e acessíveis**
-- ⚡ Gosto de dar vida às páginas com **JavaScript** e microinterações
-- 🐘 Também me viro no back com **PHP** quando o projeto pede
-- 📱 Explorando o mundo mobile com **Dart & Flutter**
-- 🤝 Aberto a colaborações, freelas e projetos open source
+- 🎨 Desenvolvo **interfaces web responsivas**, priorizando usabilidade, acessibilidade e consistência visual.
+- ⚡ Tenho interesse em aprimorar a experiência do usuário por meio de soluções interativas e funcionais com **JavaScript**.
+- 🐘 Possuo conhecimentos em desenvolvimento back-end com **PHP**, aplicando-os conforme as necessidades de cada projeto.
+- 📱 Atualmente, estou expandindo meus conhecimentos em desenvolvimento mobile com **Dart e Flutter**.
+- 🤝 Busco oportunidades de **colaboração**, desenvolvimento profissional e participação em projetos que agreguem valor e conhecimento.
 
 ---
 
