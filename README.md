@@ -19,7 +19,7 @@ const kaiky = {
   cargo:      "Desenvolvedor Front-end",
   foco:       ["Interfaces", "Experiência do usuário (UX/UI)", "Qualidade de código"],
   stack:      ["HTML", "CSS", "JavaScript", "PHP", "Dart"],
-  aprendendo: "Flutter e desenvolvimento de aplicações mobile",
+  aprendendo: "Desenvolvimento mobile com Flutter e Firebase",
   objetivo:   "Criar soluções digitais funcionais, intuitivas e eficientes",
 };
 ```
@@ -27,7 +27,7 @@ const kaiky = {
 - 🎨 Desenvolvo **interfaces web responsivas**, priorizando usabilidade, acessibilidade e consistência visual.
 - ⚡ Tenho interesse em aprimorar a experiência do usuário por meio de soluções interativas e funcionais com **JavaScript**.
 - 🐘 Possuo conhecimentos em desenvolvimento back-end com **PHP**, aplicando-os conforme as necessidades de cada projeto.
-- 📱 Atualmente, estou expandindo meus conhecimentos em desenvolvimento mobile com **Dart e Flutter**.
+- 📱 Atualmente, desenvolvo aplicativos mobile com **Dart, Flutter e Firebase**.
 - 🤝 Busco oportunidades de **colaboração**, desenvolvimento profissional e participação em projetos que agreguem valor e conhecimento.
 
 ---
@@ -42,7 +42,7 @@ const kaiky = {
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,figma,mysql,firebase&theme=dark" />
 
 </div>
 
@@ -71,21 +71,31 @@ const kaiky = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>💇‍♀️ Søstre — Beleza & Cuidado <sub><i>(repositório privado)</i></sub></h3>
+      <p>Aplicativo mobile de <b>agendamento e gestão de um salão de beleza</b>, com áreas da administradora e das profissionais: agenda com horários livres calculados automaticamente, ficha e histórico das clientes, serviços, bloqueios de agenda, financeiro, relatórios gerenciais e PDFs com a identidade visual do salão. As regras de segurança do banco são cobertas por testes automatizados.</p>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>📦 <a href="https://github.com/kaikysza/rpm">RPM</a></h3>
-      <p>Sistema de gerenciamento de estoque para a loja <b>RPM Wear</b>: cadastro, edição, listagem e exclusão de produtos, com login e painel administrativo.</p>
+      <h3>📦 <a href="https://github.com/kaikysza/rpm">RPM Wear</a></h3>
+      <p>Sistema web de <b>vendas, estoque e gestão</b> para uma loja de roupas: ponto de venda com carrinho, estoque, cadastros, dashboard, gráficos e relatórios em PDF, com acesso por cargo (vendedor, caixa, estoquista e gerente).</p>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🎥 <a href="https://github.com/kaikysza/cinefita">Cinefita</a></h3>
-      <p>Sistema de gerenciamento de <b>locadora de filmes</b>: catálogo com cadastro, edição e remoção de filmes, protegido por login de administrador.</p>
+      <h3>🎥 <a href="https://github.com/kaikysza/cinefita">CineFita</a></h3>
+      <p>Sistema web de gerenciamento de uma <b>locadora de filmes</b>: catálogo com cadastro, edição e exclusão sem recarregar a página (AJAX), paginação e login de administrador.</p>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+      <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
+      <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
     </td>
   </tr>
 </table>
