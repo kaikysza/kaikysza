@@ -28,6 +28,7 @@ const kaiky = {
 - ⚡ Tenho interesse em aprimorar a experiência do usuário por meio de soluções interativas e funcionais com **JavaScript**.
 - 🐘 Possuo conhecimentos em desenvolvimento back-end com **PHP**, aplicando-os conforme as necessidades de cada projeto.
 - 📱 Atualmente, desenvolvo aplicativos mobile com **Dart, Flutter e Firebase**.
+- 🚀 Sou sócio da **[Hayate](https://github.com/hayate-startup)**, startup que desenvolve um SaaS de gestão para pequenos negócios.
 - 🤝 Busco oportunidades de **colaboração**, desenvolvimento profissional e participação em projetos que agreguem valor e conhecimento.
 
 ---
@@ -70,6 +71,19 @@ const kaiky = {
 ## 🚀 Projetos em destaque
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>⚡ <a href="https://github.com/hayate-startup">Hayate</a> <sub><i>(startup · sou sócio · repositório privado)</i></sub></h3>
+      <p><b>SaaS de gestão para pequenos negócios</b>, com módulos que cada cliente ativa conforme a necessidade e temas visuais próprios para cada marca. O primeiro cliente é um salão de beleza. Monorepo com API, site e design system compartilhado, CI em todo pull request e ambientes separados de staging e produção.</p>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white" />
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3>💇‍♀️ Søstre — Beleza & Cuidado <sub><i>(repositório privado)</i></sub></h3>
